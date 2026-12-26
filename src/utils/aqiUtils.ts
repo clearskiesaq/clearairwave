@@ -22,7 +22,7 @@ export const AQI_BREAKPOINTS: AQIBreakpoint[] = [
   { min: 35.5,  max: 55.4,  aqiLo: 101, aqiHi: 150, category: 'Unhealthy for Sensitive Groups', color: '#fb923c' },
   { min: 55.5,  max: 125.4, aqiLo: 151, aqiHi: 200, category: 'Unhealthy',                      color: '#f87171' },
   { min: 125.5, max: 225.4, aqiLo: 201, aqiHi: 300, category: 'Very Unhealthy',                 color: '#c084fc' },
-  { min: 225.5, max: 500.4, aqiLo: 301, aqiHi: 500, category: 'Hazardous',                      color: '#7f1d1d' },
+  { min: 225.5, max: 325.4, aqiLo: 301, aqiHi: 500, category: 'Hazardous',                      color: '#7f1d1d' },
 ];
 
 /** Compute AQI from a raw PM2.5 reading in µg/m³ (24-hour average). */
